@@ -20,3 +20,21 @@ Hello, World!
 My name is Sailu
 I am learning Python
 ```
+
+## Program 2: Addition of Two Numbers
+
+**File Name:** addition.py
+
+### Explanation
+This program adds two numbers using the addition (+) operator.
+
+- a and b are variables.
+- The + operator is used to add two numbers.
+- print() displays the result.
+
+### Output
+```text
+First Number: 10
+Second Number: 20
+Sum: 30
+```
