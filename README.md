@@ -38,6 +38,10 @@ First Number: 10
 Second Number: 20
 Sum: 30
 ```
+## Program 3:Student Marks Calculator
+
+**File Name:**Student Marks Calculator.py
+
 ### **Explanation**
 
 This program is used to calculate student total marks, average marks and result.
